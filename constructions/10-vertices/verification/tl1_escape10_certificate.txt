@@ -1,0 +1,6 @@
+Simple polygon, genuine corners: 10 nonadjacent pairs: 35
+Exact disk: center (2,-2), radius 8/5 in actual polygon; winding +1.
+Assignments: 2430 nonsingular: 2416 singular: 14
+Feasible solutions/extreme-point tests: 27 actual side order <= 0: 0
+Nonzero square solutions: [((1, 4, 7, 10), 2, (Fraction(-691, 2), Fraction(-665, 2)))]
+10-VERTEX CERTIFICATE PASSED
