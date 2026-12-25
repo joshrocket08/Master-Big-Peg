@@ -1,0 +1,6 @@
+Simple polygon, genuine corners: 12 nonadjacent pairs: 54
+Limiting distance >= 2, winding number +1; eventual fixed disk of radius 8/5.
+Assignments: 5082 nonsingular: 5044 singular: 38
+Feasible solutions/extreme-point tests: 34 positive-limit squares: 0
+Nonzero square solutions: [((1, 5, 8, 12), 1, (Fraction(-691, 2), Fraction(-665, 2)))]
+CERTIFICATE PASSED
