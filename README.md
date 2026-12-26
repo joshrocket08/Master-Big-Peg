@@ -8,7 +8,7 @@ An inscribed square has all four vertices on the boundary. Its edges need not li
 
 [The size of inscribed squares and crosspolytopes](papers/inscribed-squares-and-crosspolytopes.pdf) gives the counterexample in §2. After rescaling, the polygon encloses a unit disk and its unique square has side $160\sqrt{2}/T$ for $T \ge 100$. Doubling $T$ halves the side length. The paper also treats real analytic curves, grid polygons and regular crosspolytopes in higher dimensions.
 
-[Realization of inscribed square multiplicities](papers/realization-of-inscribed-square-multiplicities.pdf) asks which counts of inscribed squares can occur at each side length on a smooth Jordan curve. It characterizes all possible counts, including infinite ones, even when the curve must enclose an arbitrarily large disk. For example, one can prescribe exactly two squares of side 1, three of side 2 and no others.
+[Inscribed square multiplicities by side length and cyclic order](papers/realization-of-inscribed-square-multiplicities.pdf) classifies the possible counts of inscribed squares on a smooth Jordan curve by side length and by the order in which the curve meets their vertices. Theorem 1.1 treats all three cyclic orders simultaneously. For example, a curve can enclose an arbitrarily large disk and inscribe exactly three squares, all of side 1, one of each type.
 
 ## Polygon constructions
 
